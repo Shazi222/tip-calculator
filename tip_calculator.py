@@ -4,7 +4,7 @@
 def calculate_tip(bill_amount, tip_percent):
     """Return the tip amount for a given bill and tip percentage."""
     if bill_amount < 0:
-        raise ValueError("Bill amount cannot be negetive")
+        raise ValueError("Bill amount cannot be negative")
     if tip_percent < 0:
         raise ValueError("Tip percentage cannot be negative")
     return round(bill_amount * tip_percent / 100, 2)
